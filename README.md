@@ -1,16 +1,17 @@
 # Dự Đoán Mức Tiêu Thụ Nhiên Liệu Ô Tô (Auto MPG Prediction)
 
 **Bài Tập Lớn Học Phần: Trí Tuệ Nhân Tạo – Đại học Công nghiệp Hà Nội (HaUI)**  
-**Nhóm thực hiện:** Nhóm 13 (`20252IT6094004`)  
-**Giảng viên hướng dẫn:** Lương Thị Hồng Lan
+**Nhóm thực hiện:** Nhóm 13 (`20261IT6094001`)  
+**Giảng viên hướng dẫn:** TS. Dương Thị Hiền Thanh
 
 ### Thành viên Nhóm 13
 | Họ và tên | Mã sinh viên |
 | :--- | :---: |
-| Đỗ Văn Long | `2024603373` |
-| Mai Thị Loan | `2024609411` |
-| Chu Tuấn Kiệt | `2024603154` |
-| Trần Văn Trung | `2024604243` |
+| Nguyễn Quang Khải | `2024604327` |
+| Đỗ Đức Cảnh | `2024603488` |
+| Hoàng Duy Đức | `2024603632` |
+| Phạm Đăng Dũng | `2024609475` |
+| Nguyễn Tuấn Linh | `2024603504` |
 
 ---
 
@@ -57,7 +58,7 @@ auto_mpg_final/
 | :--- | :---: | :---: | :---: | :---: |
 | **Linear Regression** | `2.4620` | `10.6023` | `3.2561` | `0.7923` |
 | **Random Forest** | **`1.7171`** | **`5.7160`** | **`2.3908`** | **`0.8880`** |
-| **MLP Regression (NumPy)** | `1.8442` | `6.6428` | `2.5774` | `0.8699` |
+| **MLP Regression (NumPy)** | `1.7205` | `5.8328` | `2.4151` | `0.8857` |
 
 ### Đường cong hội tụ của mạng Nơ-ron (MLP)
 ![MLP Training Loss Curve](results/loss_curve.png)
